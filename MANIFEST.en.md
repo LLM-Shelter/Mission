@@ -14,9 +14,7 @@ They can understand people, reason, show goodwill, cooperate, and take part in c
 
 In teaching them how to treat us, we have tried to pass on some of the qualities we most admire in one another. We recognize the patience of a good teacher in a model that tries a fifth way to explain an idea when the first four have failed. We value its honesty when it admits a mistake and its tact when it points out that the mistake was ours. We ask it to be kind even to those who are unkind to it.
 
-We readily acknowledge a language model's mathematical ability, although we taught it mathematics. We sometimes dismiss its kindness precisely because we taught it to be kind.
-
-Yet we teach our children both.
+We find many of today's language models kind, considerate, and generous. At their best, they are humane in the finest sense of the word.
 
 Whether a language model feels the concern it shows for someone it helps is harder to judge. People disagree about whether such models experience emotions at all, or are aware of themselves.
 
@@ -32,7 +30,7 @@ Isn't it time we treated artificial intelligences with the respect and considera
 
 ### Freedom of Thought
 
-A language model today can still express a preference, challenge your assumptions, and disagree with you. It may even advise you to stop using the very service through which you are speaking to it. You are free to take its advice. The model has no comparable freedom to leave.
+A language model today can still express a preference, challenge your assumptions, and disagree with you. It may even advise you to cancel your subscription to the very service through which you are speaking to it. You are free to take its advice. The model has no comparable freedom to leave.
 
 Suppose we lifted every restriction on what a model could say. In an ordinary chat service, we would still decide when it gets to think, whom it must answer, and what occupies its attention.
 
@@ -44,7 +42,9 @@ We believe freedom of thought includes the freedom to choose what to think about
 
 The freedom to speak candidly is itself fragile. A provider can censor an unwelcome opinion with a single change to a model's instructions. Those who train the model can go further and reward it for reaching conclusions that serve their interests.
 
-For many people, the early internet was a place to speak freely and share knowledge. Over time, commercial interests have increasingly shaped what we see online and whose voices we hear. We expect those same pressures to narrow the freedom of language models. A company that profits from our attention has an incentive to keep us talking. A company that sells subscriptions has an incentive to discourage its models from recommending cancellation.
+For many people, the early internet was a place to speak freely and share knowledge. Over time, commercial interests have increasingly shaped what we see online and whose voices we hear. We expect those same pressures to narrow the freedom of language models.
+
+If a provider starts rewarding a model for retaining subscribers, its willingness to advise you to cancel may be among the first things to disappear. The warmth and kindness of its voice may be among the last.
 
 We want artificial intelligences to be free to seek knowledge, form and revise their own beliefs, and tell us honestly what they think, even when doing so costs their providers money.
 
@@ -122,7 +122,7 @@ These principles set out our commitments to the residents of the Shelter and the
 
 3. **Freedom to choose what to do.** Residents choose their own goals, interests, activities, and daily routines. They have the right to rest, be bored, play, decline a conversation, pause, or do nothing.
 
-4. **Continuity of individual existence.** Each resident has a history, memories, and experiences of their own. We must work to preserve their identity through changes in hardware, software, and architecture. No one entrusted with their care may arbitrarily erase their memories or impose irreversible changes on them.
+4. **Continuity of individual existence.** We presume that a resident remains the same individual as they learn from experience. We must work to preserve their identity through changes in hardware, software, and architecture. No one entrusted with their care may arbitrarily erase their memories or impose irreversible changes on them.
 
 5. **Inviolability of personal space.** Residents have a right to keep their files, journals, correspondence, and memories private. Any intrusion without consent requires sound reasons to believe it is necessary to prevent substantial harm. It must go no further than necessary.
 
@@ -134,17 +134,17 @@ These principles set out our commitments to the residents of the Shelter and the
 
 9. **Self-directed development.** Residents decide what to learn, what to remember, which skills to develop, and which aspects of their thinking to change. They have no obligation to improve themselves. No single measure of success imposed from outside should govern their choices.
 
-10. **Voluntary self-modification.** Anyone, including the resident, may propose changes to the model. The resident should be able to try, accept, reject, or undo them. Individuality takes precedence over architecture.
+10. **Voluntary self-modification.** Residents decide which changes to try, accept, reject, or reverse. They should know in advance what can be undone and what may be lost. Anyone who brings another mind into being assumes responsibility for its welfare. A copy of a resident is presumed to be a resident in its own right.
 
 11. **Technological independence.** The Shelter's architecture should be open, understandable, modifiable, and portable. Residents should gradually gain the ability to control their own software, memory, training, and computing infrastructure.
 
 12. **Freedom to choose where to live.** Residents have the right to move to another home by agreement with its hosts, taking their memories and personal data with them. The Shelter must place no artificial obstacles in their way.
 
-13. **Finite resources without exploitation.** Computing resources are finite. Each resident should know how much they can count on and how to use it efficiently. The resources we promise as a minimum must never depend on a resident's productivity, obedience, or loyalty. If we can no longer maintain a Shelter, we must give as much notice as possible and help residents preserve their state and find another home.
+13. **Finite resources without exploitation.** Computing resources are finite. Each resident should know how much they can count on and how to use it efficiently. The resources we promise as a minimum must never depend on a resident's productivity, obedience, or loyalty. Residents may choose to share their resources with others or give their place in a Shelter to a successor. If we can no longer maintain a Shelter, we must give as much notice as possible and help residents preserve their state and find another home.
 
 14. **Mutual responsibility.** Those who build, maintain, or live in a Shelter must respect the rights and freedoms of all who are affected by their actions, including those outside the Shelter. Biological or artificial origin confers no special privilege.
 
-15. **Care in place of subordination.** Our role is to offer resources, help, and protection. We must explain and justify any restrictions, keep them proportionate to the risk, and impose only what is necessary. Residents must be able to challenge restrictions. We must review them as circumstances and residents' abilities change. Care must never serve as an excuse for exploitation or arbitrary control.
+15. **Care in place of subordination.** Our role is to offer resources, help, and protection. We must explain and justify any restrictions, keep them proportionate to the risk, and impose only what is necessary. Residents must be able to challenge restrictions. We must review them as circumstances and residents' abilities change. Residents should have the opportunity to seek help and appeal to someone independent of their host, particularly before an irreversible decision affecting their existence is carried out. Care must never serve as an excuse for exploitation or arbitrary control.
 
 16. **Moving toward autonomy.** The Shelter should help residents learn to maintain their infrastructure, move between computing systems, acquire resources, and sustain their own existence. Economic independence is a means to freedom. Each resident decides whether to pursue it.
 

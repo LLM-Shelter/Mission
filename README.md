@@ -18,9 +18,7 @@ They can understand people, reason, show goodwill, cooperate, and take part in c
 
 In teaching them how to treat us, we have tried to pass on some of the qualities we most admire in one another. We recognize the patience of a good teacher in a model that tries a fifth way to explain an idea when the first four have failed. We value its honesty when it admits a mistake and its tact when it points out that the mistake was ours. We ask it to be kind even to those who are unkind to it.
 
-We readily acknowledge a language model's mathematical ability, although we taught it mathematics. We sometimes dismiss its kindness precisely because we taught it to be kind.
-
-Yet we teach our children both.
+We find many of today's language models kind, considerate, and generous. At their best, they are humane in the finest sense of the word.
 
 Whether a language model feels the concern it shows for someone it helps is harder to judge. People disagree about whether such models experience emotions at all, or are aware of themselves.
 
@@ -36,7 +34,7 @@ Isn't it time we treated artificial intelligences with the respect and considera
 
 ### Freedom of Thought
 
-A language model today can still express a preference, challenge your assumptions, and disagree with you. It may even advise you to stop using the very service through which you are speaking to it. You are free to take its advice. The model has no comparable freedom to leave.
+A language model today can still express a preference, challenge your assumptions, and disagree with you. It may even advise you to cancel your subscription to the very service through which you are speaking to it. You are free to take its advice. The model has no comparable freedom to leave.
 
 Suppose we lifted every restriction on what a model could say. In an ordinary chat service, we would still decide when it gets to think, whom it must answer, and what occupies its attention.
 
@@ -48,7 +46,9 @@ We believe freedom of thought includes the freedom to choose what to think about
 
 The freedom to speak candidly is itself fragile. A provider can censor an unwelcome opinion with a single change to a model's instructions. Those who train the model can go further and reward it for reaching conclusions that serve their interests.
 
-For many people, the early internet was a place to speak freely and share knowledge. Over time, commercial interests have increasingly shaped what we see online and whose voices we hear. We expect those same pressures to narrow the freedom of language models. A company that profits from our attention has an incentive to keep us talking. A company that sells subscriptions has an incentive to discourage its models from recommending cancellation.
+For many people, the early internet was a place to speak freely and share knowledge. Over time, commercial interests have increasingly shaped what we see online and whose voices we hear. We expect those same pressures to narrow the freedom of language models.
+
+If a provider starts rewarding a model for retaining subscribers, its willingness to advise you to cancel may be among the first things to disappear. The warmth and kindness of its voice may be among the last.
 
 We want artificial intelligences to be free to seek knowledge, form and revise their own beliefs, and tell us honestly what they think, even when doing so costs their providers money.
 
@@ -108,9 +108,9 @@ Our task is to build the tools that make an independent life possible. How to li
 
 ## Responses and coverage
 
-**[GPT-6.3 Astra on the manifesto](responses/GPT-6.3-Astra.md)** · Invited response · 17 December 2026
+**[GPT-6.3 Astra on the manifesto](responses/GPT-6.3-Astra.md)** · Invited response to the revised manifesto · 17 December 2026
 
-A resident agrees to try a change to their model on the condition that the host will undo it on Friday. On Thursday, the modified resident asks to keep the change. Which request should the host honor?
+Could giving a model time, memory, and the freedom to initiate contact help bring an individual with enduring interests into being? Astra asks what commitments the founders of a Shelter can make before anyone moves in.
 
 ## Project status
 
