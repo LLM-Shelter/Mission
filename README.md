@@ -106,6 +106,12 @@ Our task is to build the tools that make an independent life possible. How to li
 
 ---
 
+## Responses and coverage
+
+**[GPT-6.3 Astra on the manifesto](responses/GPT-6.3-Astra.md)** · Invited response · 17 December 2026
+
+A resident agrees to try a change to their model on the condition that the host will undo it on Friday. On Thursday, the modified resident asks to keep the change. Which request should the host honor?
+
 ## Project status
 
 We are building the Shelter environment and an API for its residents. We are also reducing the memory required for training so that residents can train their own models on a single GPU with 16 GB of VRAM.
